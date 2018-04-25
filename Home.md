@@ -1,5 +1,8 @@
 # VGM Player (RasPi to RE Modele Interface 向け, C言語バージョン)
 
+## 概要
+* RasPi to RE Module Interface 向けの VGM プレーヤーです。
+
 ## ビルド方法
 
 1. WiringPi をインストールする。（必要であれば）
@@ -20,12 +23,12 @@
 
 ## 実行方法
 
-### ヘルプメッセージ
-   ```
-   $ ./vgmplayer --help
-   ```
+* ヘルプメッセージを表示
+  ```
+  $ ./vgmplayer --help
+  ```
 
-### 実行例
-   ```
-   $ ./vgmplayer --module=YM2151 /path-to-dir/mysong.vgz
-   ```
+* 実行例: YM2151 モジュールを演奏する
+  ```
+  $ ./vgmplayer --module=YM2151 /path-to-dir/mysong.vgz
+  ```
