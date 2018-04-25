@@ -10,9 +10,9 @@
    $ sudo apt-get install wiringpi
    ```
 
-1. このリポジトリをクローンする。
+1. このリポジトリ（開発中のブランチ）をクローンする。
    ```
-   $ git clone https://github.com/tettoon/vgmplayer-rpi-re-c.git
+   $ git clone -b develop https://github.com/tettoon/vgmplayer-rpi-re-c.git
    ```
 
 1. ビルドする。
