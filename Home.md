@@ -1,6 +1,6 @@
 # VGM Player (RasPi to RE Modele Interface 向け, C言語バージョン)
 
-* 2018/8/12 現在、Raspbian の Lite 版でエラーが出るという報告があります。対応完了までの間は with Desktop 版を使用することをお勧めします。
+* 2018/8/12 現在、Raspbian の最近のバージョンでエラーが出るという報告があります。
 
 ## 概要
 * RasPi to RE Module Interface 向けの VGM プレーヤーです。
