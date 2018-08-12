@@ -1,18 +1,16 @@
 # VGM Player (RasPi to RE Modele Interface 向け, C言語バージョン)
 
-* 2018/8/12 現在、Raspbian の最近のバージョンでエラーが出るという報告があります。
-
 ## 概要
 * RasPi to RE Module Interface 向けの VGM プレーヤーです。
 
 ## ビルド方法
 
-1. WiringPi をインストールする。（必要であれば）
+1. 必要なパッケージをインストールする。
    ```
    $ sudo apt-get install git wiringpi
    ```
 
-1. このリポジトリ（masterブランチ）をクローンする。
+1. このリポジトリをクローンする。
    ```
    $ git clone https://github.com/tettoon/vgmplayer-rpi-re-c.git
    ```
