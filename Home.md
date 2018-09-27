@@ -1,7 +1,7 @@
-# VGM Player (RasPi to RE Modele Interface 向け, C言語バージョン)
+# VGM / S98 プレーヤー (RasPi to RE Modele Interface 向け, C言語バージョン)
 
 ## 概要
-* RasPi to RE Module Interface 向けの VGM プレーヤーです。
+* RasPi to RE Module Interface 向けの VGM / S98 プレーヤーです。
 
 ## ビルド方法
 
@@ -21,7 +21,7 @@
    $ make
    ```
 
-## 実行方法
+## VGMプレーヤーの実行方法
 
 * ヘルプメッセージを表示
   ```
@@ -31,4 +31,16 @@
 * 実行例: YM2151 モジュールを演奏する
   ```
   $ ./vgmplayer --module=YM2151 /path-to-dir/mysong.vgz
+  ```
+
+## S98プレーヤーの実行方法
+
+* ヘルプメッセージを表示
+  ```
+  $ ./s98player --help
+  ```
+
+* 実行例: YM2608 モジュールを演奏する
+  ```
+  $ ./s98player --module=YM2608 /path-to-dir/mysong.s98
   ```
