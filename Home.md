@@ -33,6 +33,11 @@
   $ ./vgmplayer --module=YM2151 /path-to-dir/mysong.vgz
   ```
 
+* 実行例: プレイリストを指定して YM2151 モジュールを演奏する
+  ```
+  $ ./vgmplayer --module=YM2151 -l /path-to-dir/mysongs.m3u
+  ```
+
 ## S98プレーヤーの実行方法
 
 * ヘルプメッセージを表示
@@ -43,4 +48,9 @@
 * 実行例: YM2608 モジュールを演奏する
   ```
   $ ./s98player --module=YM2608 /path-to-dir/mysong.s98
+  ```
+
+* 実行例: プレイリストを指定して YM2608 モジュールを演奏する
+  ```
+  $ ./s98player --module=YM2608 -l /path-to-dir/mysongs.m3u
   ```
