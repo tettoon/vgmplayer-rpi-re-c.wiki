@@ -1,4 +1,4 @@
-# VGM / S98 プレーヤー (RasPi to RE Modele Interface 向け, C言語バージョン)
+# VGM / S98 プレーヤー (RasPi to RE Module Interface 向け, C言語バージョン)
 
 ## 概要
 * RasPi to RE Module Interface 向けの VGM / S98 プレーヤーです。
