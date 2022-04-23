@@ -10,6 +10,12 @@
    $ sudo apt-get install git wiringpi
    ```
 
+   もしかしたら、次のような方法で WiringPi をインストールする必要があるかも知れない。
+   ```
+   $ wget https://github.com/WiringPi/WiringPi/releases/download/2.61-1/wiringpi-2.61-1-arm64.deb
+   $ sudo dpkg -i wiringpi-2.61-1-arm64.deb
+   ```
+
 1. このリポジトリをクローンする。
    ```
    $ git clone https://github.com/tettoon/vgmplayer-rpi-re-c.git
@@ -66,3 +72,5 @@
   ```
   $ ./s98player --module=YM2608 -l /path-to-dir/mysongs.m3u
   ```
+
+* 複数のモジュールに対応したデバイス (RasPi to RE Expansion Board 等) のために --module オプションにカンマ区切りで複数のモジュール名を与えることができる。
