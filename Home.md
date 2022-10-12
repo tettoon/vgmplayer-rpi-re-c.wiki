@@ -2,6 +2,7 @@
 
 ## 概要
 * RasPi to RE Module Interface 向けの VGM / S98 プレーヤーです。
+* RasPi OPN Board, RasPi OPNA Board にも使用できます。
 
 ## ビルド方法
 
