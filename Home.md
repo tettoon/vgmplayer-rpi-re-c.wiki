@@ -11,9 +11,16 @@
    ```
 
    もしかしたら、次のような方法で WiringPi をインストールする必要があるかも知れない。
+
+   RaspberryPi OS 64bit の場合
    ```
    $ wget https://github.com/WiringPi/WiringPi/releases/download/2.61-1/wiringpi-2.61-1-arm64.deb
    $ sudo dpkg -i wiringpi-2.61-1-arm64.deb
+   ```
+   RaspberryPi OS 32bit の場合
+   ```
+   $ wget https://github.com/WiringPi/WiringPi/releases/download/2.61-1/wiringpi-2.61-1-armhf.deb
+   $ sudo dpkg -i wiringpi-2.61-1-armhf.deb
    ```
 
 1. このリポジトリをクローンする。
